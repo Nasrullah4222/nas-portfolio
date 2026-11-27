@@ -19,7 +19,7 @@ export const myProjects = [
     href: "https://wellora-blue.vercel.app/",
     githubUrl: "https://github.com/Nasrullah4222/wellora",
     logo: "",
-    image: "/assets/projects/Ustaad.png",
+    image: "/assets/projects/wellora.png",
     tags: [
       {
         id: 1,
