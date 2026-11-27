@@ -7,7 +7,7 @@ const educationItems = [
     institution: "East West University, Bangladesh",
     logo: "/assets/socials/EWU.png",
     program: "B.Sc. in Computer Science and Engineering",
-    date: "Graduation: December 2026",
+    date: "Graduation: 17 December, 2026",
     result: "CGPA: 3.10/4.00",
   },
   {

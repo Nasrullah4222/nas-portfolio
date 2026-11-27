@@ -6,6 +6,45 @@ export const CALENDLY_URL =
 export const myProjects = [
   {
     id: 1,
+    title: "Wellora - A Home Medical Service",
+    description:
+      "Wellora connects patients with healthcare professionals for convenient home-based medical services, doctor consultations, appointment booking, medical report management, and AI-powered health recommendations.",
+    subDescription: [
+      "Developed a scalable application using React, Javascript and NodeJs, integrating Map APIs to locate and display Doctor and Nurse.",
+      "Implemented secure authentication and database management using Postgresql Core Identity and Entity Framework Core.",
+      "Intrigrated with AI analysis and Inteligent system is being exposed for better usability.",
+      "The Database is stored in Supabase for real prodcution experience.",
+      "The project is still on progress...",
+    ],
+    href: "https://wellora-blue.vercel.app/",
+    githubUrl: "https://github.com/Nasrullah4222/wellora",
+    logo: "",
+    image: "/assets/projects/Ustaad.png",
+    tags: [
+      {
+        id: 1,
+        name: "NodeJs",
+        path: "/assets/logos/nodejs-icon.svg",
+      },
+      {
+        id: 2,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "PostgresSQL",
+        path: "assets/logos/postgresql-icon.svg",
+      },
+      {
+        id: 4,
+        name: "TailwindCSS",
+        path: "/assets/logos/scss-svgrepo-com.svg",
+      },
+    ],
+  },
+  {
+    id: 2,
     title: "Ustaad - A digital Parking Booking System",
     description:
       "A platform that connects car owners with garage owners, allowing users to book their preferred parking slots while helping garage owners maximize occupancy and generate additional revenue.",
@@ -47,7 +86,44 @@ export const myProjects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
+    title: "HandwrittenOCR",
+    description:
+      "A OCR platform that convert human handwriting to text file.",
+    subDescription: [
+      "Used fine tuned model ChandraOCR",
+      "Real time confidence score is being created while Text extraction",
+      "The finetuned model adapter is deployed on Modal.com platform",
+    ],
+    href: "https://vt-with-chandra-gemma4-ocr.vercel.app/",
+    githubUrl: "https://github.com/Nasrullah4222/VT-With-Chandra-Gemma4OCR",
+    logo: "",
+    image: "/assets/projects/BengaliOCR.png",
+    tags: [
+      {
+        id: 1,
+        name: "NodeJs",
+        path: "/assets/logos/nodejs-icon.svg",
+      },
+      {
+        id: 2,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "MongoDB",
+        path: "/assets/logos/mongodb.svg",
+      },
+      {
+        id: 4,
+        name: "TailwindCSS",
+        path: "/assets/logos/scss-svgrepo-com.svg",
+      },
+    ],
+  },
+  {
+    id: 4,
     title: "Interview Planner",
     description:
       "A generative AI project, that can generate complete roadmap according to the targeted company description with Resume.",
@@ -85,43 +161,7 @@ export const myProjects = [
     ],
   },
   {
-    id: 3,
-    title: "HandwrittenOCR",
-    description:
-      "A OCR platform that convert human handwriting to text file.",
-    subDescription: [
-      "Used fine tuned model, gemma4, for OCR transformationn",
-      "The project is still on progress...",
-    ],
-    href: "https://automated-bangla-english-handwritte.vercel.app/",
-    githubUrl: "",
-    logo: "",
-    image: "/assets/projects/BengaliOCR.png",
-    tags: [
-      {
-        id: 1,
-        name: "NodeJs",
-        path: "/assets/logos/nodejs-icon.svg",
-      },
-      {
-        id: 2,
-        name: "React",
-        path: "/assets/logos/react.svg",
-      },
-      {
-        id: 3,
-        name: "MongoDB",
-        path: "/assets/logos/mongodb.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/scss-svgrepo-com.svg",
-      },
-    ],
-  },
-  {
-    id: 4,
+    id: 5,
     title: "Flower Classifier",
     description:
       "A website that can identify flower and additional Information",
