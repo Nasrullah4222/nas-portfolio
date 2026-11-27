@@ -98,7 +98,7 @@ export const myProjects = [
     href: "https://vt-with-chandra-gemma4-ocr.vercel.app/",
     githubUrl: "https://github.com/Nasrullah4222/VT-With-Chandra-Gemma4OCR",
     logo: "",
-    image: "/assets/projects/BenglaOCR.png",
+    image: "/assets/projects/BanglaOCR.png",
     tags: [
       {
         id: 1,
